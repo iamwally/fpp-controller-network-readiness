@@ -33,7 +33,7 @@ The install script creates a wrapper at:
 Add a Script item to your startup playlist and select `controller_network_readiness.sh`.
 
 Logs are written to `/home/fpp/media/logs/controller_network_readiness.log`.
-
+```
 Here is a sample of what the logs will show:
 
 2026-12-26 09:29:14,960 INFO Mapped 192.168.10.3 -> plug 'FPP03'
@@ -77,7 +77,7 @@ Here is a sample of what the logs will show:
 2026-12-26 09:31:56,111 INFO   192.168.10.9: UP
 2026-12-26 09:31:57,128 INFO   192.168.10.10: UP
 2026-12-26 09:31:57,129 INFO All controllers online. Ready for show.
-
+```
 
 ## Requirements
 

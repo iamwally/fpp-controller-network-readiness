@@ -1,0 +1,18 @@
+{
+  "repoName": "fpp-controller-network-readiness",
+  "name": "Controller Network Readiness",
+  "author": "iamwally",
+  "description": "Wizard-driven tool to verify all FPP controllers are online before showtime and automatically power-cycle offline ones via smart plugs (Wyze, and more).",
+  "homeURL": "https://github.com/iamwally/fpp-controller-network-readiness",
+  "srcURL": "https://github.com/iamwally/fpp-controller-network-readiness.git",
+  "bugURL": "https://github.com/iamwally/fpp-controller-network-readiness/issues",
+  "allowUpdates": 1,
+  "versions": [
+    {
+      "minFPPVersion": "8.0",
+      "maxFPPVersion": "0",
+      "branch": "main",
+      "sha": ""
+    }
+  ]
+}

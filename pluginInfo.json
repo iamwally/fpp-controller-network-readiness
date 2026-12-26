@@ -10,7 +10,7 @@
   "versions": [
     {
       "minFPPVersion": "8.0",
-      "maxFPPVersion": "0",
+      "maxFPPVersion": "10.99",
       "branch": "main",
       "sha": ""
     }
